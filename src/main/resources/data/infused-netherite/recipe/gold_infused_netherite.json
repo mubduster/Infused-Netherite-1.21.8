@@ -1,0 +1,15 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        " g ",
+        "gng",
+        " g "
+    ],
+    "key": {
+        "g": "minecraft:gold_ingot",
+        "n": "minecraft:netherite_ingot"
+    },
+    "result": {
+      "id" : "infused-netherite:gold_infused_netherite"
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "#D#",
+        "gng",
+        "#D#"
+    ],
+    "key": {
+        "#": "minecraft:lapis_lazuli",
+        "D": "minecraft:diamond",
+        "g": "minecraft:gold_ingot",
+        "n": "minecraft:netherite_ingot"
+    },
+    "result": {
+      "id" : "infused-netherite:infused_netherite"
+    }
+}
