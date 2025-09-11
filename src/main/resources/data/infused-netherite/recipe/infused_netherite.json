@@ -9,7 +9,7 @@
         "#": "minecraft:lapis_lazuli",
         "D": "minecraft:diamond",
         "g": "minecraft:gold_ingot",
-        "n": "minecraft:netherite_ingot"
+        "n": "infused-netherite:gold_infused_netherite"
     },
     "result": {
       "id" : "infused-netherite:infused_netherite"
